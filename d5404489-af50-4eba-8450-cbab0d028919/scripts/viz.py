@@ -14,36 +14,22 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 composition_df = pd.read_csv(os.path.join(DATA_DIR, 'force_composition.csv'))
 army_map_df = pd.read_csv(os.path.join(DATA_DIR, 'army_size_map.csv'))
 budget_df = pd.read_csv(os.path.join(DATA_DIR, 'budget_allocation.csv'))
+sunburst_df = pd.read_csv(os.path.join(DATA_DIR, 'sunburst_force_hierarchy.csv'))
 
-# --- 1. Choropleth Map: Army Size by Country ---
+# --- 1. Choropleth Map ---
 map_fig = px.choropleth(
     army_map_df,
     locations='Country',
     locationmode='country names',
     color='Army_Size',
     color_continuous_scale='Reds',
-    title='Largest Ground Armies by Country',
     labels={'Army_Size': 'Troops'}
 )
 map_trace = map_fig.data[0]
 
-# --- 2. Pie Chart: Global Force Composition ---
-total_air = composition_df['Air_Units'].sum()
-total_navy = composition_df['Navy_Units'].sum()
-total_ground = composition_df['Ground_Units'].sum()
-
-pie_trace = go.Pie(
-    labels=['Air Units', 'Navy Units', 'Ground Units'],
-    values=[total_air, total_navy, total_ground],
-    marker=dict(colors=['#1f77b4', '#2ca02c', '#d62728']),
-    hole=0.4,
-    name='Force Composition'
-)
-
-# --- 3. Sankey Diagram: Budget Allocation ---
+# --- 2. Sankey Diagram ---
 labels = budget_df['Force_Type'].tolist()
 values = budget_df['Budget_USD_Billions'].tolist()
-
 sankey_trace = go.Sankey(
     node=dict(
         pad=15,
@@ -53,65 +39,62 @@ sankey_trace = go.Sankey(
         color="lightblue"
     ),
     link=dict(
-        source=[0]*len(labels),  # Dummy source node
+        source=[0]*len(labels),
         target=list(range(len(labels))),
         value=values
     )
 )
 
-# --- Create Subplots Layout ---
+# --- 3. Enhanced Sunburst Chart ---
+sunburst_fig = px.sunburst(
+    sunburst_df,
+    path=['Force_Type', 'Unit_Type', 'Country'],
+    values='Count',
+    maxdepth=-1,  # show full depth
+    color='Force_Type',
+    color_discrete_map={'Air': '#1f77b4', 'Navy': '#2ca02c', 'Ground': '#d62728'}
+)
+sunburst_trace = sunburst_fig.data[0]
+sunburst_trace.domain = dict(x=[0, 1], y=[0, 1])  # occupy full subplot space
+
+# --- Create 3-row Subplot Layout ---
 fig = make_subplots(
-    rows=2, cols=2,
+    rows=3, cols=1,
     specs=[
-        [{"type": "choropleth"}, {"type": "domain"}],
-        [{"type": "domain", "colspan": 2}, None]
+        [{"type": "choropleth"}],
+        [{"type": "domain"}],
+        [{"type": "domain"}]
     ],
     subplot_titles=[
         "<b>Army Size by Country</b>",
-        "",  # Leave pie chart title blank
-        "<b>Budget Allocation</b>"
+        "<b>Military Budget Allocation</b>",
+        "<b>Military Unit Hierarchy</b>"
     ],
-    vertical_spacing=0.15,
-    horizontal_spacing=0.05
+    vertical_spacing=0.12
 )
 
-# Add traces
 fig.add_trace(map_trace, row=1, col=1)
-fig.add_trace(pie_trace, row=1, col=2)
 fig.add_trace(sankey_trace, row=2, col=1)
-
-# Add custom title below pie chart
-fig.add_annotation(
-    text="<b>Force Composition</b>",
-    x=0.78, y=0.48,
-    xref="paper", yref="paper",
-    showarrow=False,
-    font=dict(size=14, color="#333"),
-    align="center"
-)
+fig.add_trace(sunburst_trace, row=3, col=1)
 
 # --- Layout Styling ---
 fig.update_layout(
-    height=800,
-    width=1200,
+    height=1300,
+    width=1000,
     title="<b>Global Military Forces Dashboard</b>",
     title_font=dict(size=22, family='Arial'),
+    font=dict(family='Arial', size=12, color='#333'),
     paper_bgcolor='#F9F9F9',
     plot_bgcolor='#FFFFFF',
-    font=dict(family='Arial', size=12, color='#333'),
-    margin=dict(t=80, b=40, l=40, r=40),
-    legend=dict(
-        orientation="h",
-        yanchor="bottom", y=-0.2,
-        xanchor="center", x=0.5,
-        bgcolor='rgba(0,0,0,0)',
-        bordercolor='gray',
-        borderwidth=1
-    )
+    margin=dict(t=80, b=40, l=40, r=40)
 )
 
 # --- Export ---
-fig.write_html(os.path.join(OUTPUT_DIR, 'dashboard.html'))
+fig.write_html(
+    os.path.join(OUTPUT_DIR, 'dashboard.html'),
+    include_plotlyjs='cdn',
+    full_html=True
+)
 fig.write_image(os.path.join(OUTPUT_DIR, 'screenshot.png'))
 
-print("✅ Dashboard exported to /outputs/Dashboard.html and screenshot.png")
+print("✅ Zoomed Sunburst dashboard exported to /outputs/Dashboard.html and screenshot.png")

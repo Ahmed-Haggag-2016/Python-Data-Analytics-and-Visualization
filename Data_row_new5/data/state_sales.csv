@@ -1,0 +1,51 @@
+state_code,state,sales
+AL,Alabama,29696608.0
+AK,Alaska,37183521.0
+AZ,Arizona,32124352.0
+AR,Arkansas,29519743.0
+CA,California,24064466.0
+CO,Colorado,34065235.0
+CT,Connecticut,24691425.0
+DE,Delaware,45129785.0
+FL,Florida,48364824.0
+GA,Georgia,22254868.0
+HI,Hawaii,40627627.0
+ID,Idaho,28800271.0
+IL,Illinois,30562005.0
+IN,Indiana,46651849.0
+IA,Iowa,8196623.0
+KS,Kansas,8920818.0
+KY,Kentucky,5909828.0
+LA,Louisiana,42467893.0
+ME,Maine,40017054.0
+MD,Maryland,44150547.0
+MA,Massachusetts,49037825.0
+MI,Michigan,40962135.0
+MN,Minnesota,25766571.0
+MS,Mississippi,40123813.0
+MO,Missouri,10322349.0
+MT,Montana,33796446.0
+NE,Nebraska,11450898.0
+NV,Nevada,47510101.0
+NH,New Hampshire,28483174.0
+NJ,New Jersey,23659787.0
+NM,New Mexico,16905003.0
+NY,New York,39840516.0
+NC,North Carolina,25526765.0
+ND,North Dakota,30579528.0
+OH,Ohio,5845541.0
+OK,Oklahoma,32793597.0
+OR,Oregon,32544308.0
+PA,Pennsylvania,32762030.0
+RI,Rhode Island,47468664.0
+SC,South Carolina,35681913.0
+SD,South Dakota,21177856.0
+TN,Tennessee,24666438.0
+TX,Texas,36393404.0
+UT,Utah,7710146.0
+VT,Vermont,35004502.0
+VA,Virginia,35178704.0
+WA,Washington,14467215.0
+WV,West Virginia,10801683.0
+WI,Wisconsin,19194276.0
+WY,Wyoming,21366985.0

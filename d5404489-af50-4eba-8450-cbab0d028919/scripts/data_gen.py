@@ -44,3 +44,20 @@ print("✅ Data generation complete. Files saved to /data:")
 print("- force_composition.csv")
 print("- army_size_map.csv")
 print("- budget_allocation.csv")
+
+# --- 4. Sunburst Hierarchical Data ---
+hierarchy = []
+for country in countries:
+    for force in force_types:
+        if force == "Air":
+            units = ['Fighter Jets', 'Bombers', 'Transport Aircraft']
+        elif force == "Navy":
+            units = ['Destroyers', 'Submarines', 'Aircraft Carriers']
+        else:  # Ground
+            units = ['Infantry', 'Tanks', 'Artillery']
+        for unit in units:
+            count = np.random.randint(50, 1200)
+            hierarchy.append([force, unit, country, count])
+
+sunburst_df = pd.DataFrame(hierarchy, columns=['Force_Type', 'Unit_Type', 'Country', 'Count'])
+sunburst_df.to_csv(os.path.join(DATA_DIR, 'sunburst_force_hierarchy.csv'), index=False)

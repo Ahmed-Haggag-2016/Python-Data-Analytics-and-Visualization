@@ -1,0 +1,13 @@
+region,category,sales
+West,Electronics,9170220
+West,Home & Garden,12203245
+West,Clothing,5001144
+South,Electronics,8023326
+South,Home & Garden,6467559
+South,Clothing,5923386
+Northeast,Electronics,6862602
+Northeast,Home & Garden,8455607
+Northeast,Clothing,8967675
+Midwest,Electronics,10388167
+Midwest,Home & Garden,9191945
+Midwest,Clothing,11852195

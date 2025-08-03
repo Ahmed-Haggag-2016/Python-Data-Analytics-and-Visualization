@@ -1,0 +1,5 @@
+metric,value,delta,prefix,suffix
+Total Revenue,120000000.0,5.2,,$
+Avg Order Value,75.0,-1.3,$,
+Total Orders,1600000.0,2.8,,
+Profit Margin,22.5,0.5,,%

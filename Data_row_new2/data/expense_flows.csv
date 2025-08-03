@@ -1,0 +1,9 @@
+source,target,value
+Total Expenses,COGS,20000000
+Total Expenses,OPEX,15000000
+Total Expenses,Taxes,5000000
+COGS,Materials,12000000
+COGS,Labor,8000000
+OPEX,Marketing,6000000
+OPEX,R&D,9000000
+OPEX,Other,0

@@ -1,0 +1,91 @@
+Force_Type,Unit_Type,Country,Count
+Air,Fighter Jets,USA,881
+Air,Bombers,USA,696
+Air,Transport Aircraft,USA,70
+Navy,Destroyers,USA,890
+Navy,Submarines,USA,216
+Navy,Aircraft Carriers,USA,437
+Ground,Infantry,USA,650
+Ground,Tanks,USA,365
+Ground,Artillery,USA,63
+Air,Fighter Jets,China,291
+Air,Bombers,China,826
+Air,Transport Aircraft,China,614
+Navy,Destroyers,China,947
+Navy,Submarines,China,141
+Navy,Aircraft Carriers,China,1005
+Ground,Infantry,China,558
+Ground,Tanks,China,825
+Ground,Artillery,China,84
+Air,Fighter Jets,Russia,255
+Air,Bombers,Russia,1154
+Air,Transport Aircraft,Russia,1075
+Navy,Destroyers,Russia,1071
+Navy,Submarines,Russia,615
+Navy,Aircraft Carriers,Russia,1179
+Ground,Infantry,Russia,752
+Ground,Tanks,Russia,451
+Ground,Artillery,Russia,779
+Air,Fighter Jets,India,211
+Air,Bombers,India,251
+Air,Transport Aircraft,India,1045
+Navy,Destroyers,India,319
+Navy,Submarines,India,865
+Navy,Aircraft Carriers,India,505
+Ground,Infantry,India,1066
+Ground,Tanks,India,345
+Ground,Artillery,India,769
+Air,Fighter Jets,UK,387
+Air,Bombers,UK,928
+Air,Transport Aircraft,UK,1126
+Navy,Destroyers,UK,841
+Navy,Submarines,UK,266
+Navy,Aircraft Carriers,UK,813
+Ground,Infantry,UK,237
+Ground,Tanks,UK,429
+Ground,Artillery,UK,542
+Air,Fighter Jets,France,1114
+Air,Bombers,France,64
+Air,Transport Aircraft,France,114
+Navy,Destroyers,France,570
+Navy,Submarines,France,697
+Navy,Aircraft Carriers,France,1136
+Ground,Infantry,France,642
+Ground,Tanks,France,441
+Ground,Artillery,France,468
+Air,Fighter Jets,Germany,338
+Air,Bombers,Germany,428
+Air,Transport Aircraft,Germany,280
+Navy,Destroyers,Germany,1067
+Navy,Submarines,Germany,90
+Navy,Aircraft Carriers,Germany,1101
+Ground,Infantry,Germany,184
+Ground,Tanks,Germany,250
+Ground,Artillery,Germany,829
+Air,Fighter Jets,Brazil,979
+Air,Bombers,Brazil,1106
+Air,Transport Aircraft,Brazil,1121
+Navy,Destroyers,Brazil,552
+Navy,Submarines,Brazil,456
+Navy,Aircraft Carriers,Brazil,854
+Ground,Infantry,Brazil,148
+Ground,Tanks,Brazil,733
+Ground,Artillery,Brazil,775
+Air,Fighter Jets,Japan,1010
+Air,Bombers,Japan,662
+Air,Transport Aircraft,Japan,692
+Navy,Destroyers,Japan,1078
+Navy,Submarines,Japan,552
+Navy,Aircraft Carriers,Japan,816
+Ground,Infantry,Japan,447
+Ground,Tanks,Japan,920
+Ground,Artillery,Japan,844
+Air,Fighter Jets,South Korea,442
+Air,Bombers,South Korea,256
+Air,Transport Aircraft,South Korea,1088
+Navy,Destroyers,South Korea,941
+Navy,Submarines,South Korea,913
+Navy,Aircraft Carriers,South Korea,792
+Ground,Infantry,South Korea,613
+Ground,Tanks,South Korea,1070
+Ground,Artillery,South Korea,145
