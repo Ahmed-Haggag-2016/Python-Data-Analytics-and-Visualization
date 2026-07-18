@@ -1,11 +1,9 @@
 # Python-Data-Visualization
 A Python Rebo for Data Visualization
 ----
-Objective
 This is a Python Rebo focused on data visualization and storytelling: given a type of plot (dashboard, Sankey diagram, etc.), The task is to recreate a similar visual that tells the same story using a dummy dataset and Python scripts for data generation and visualization.
 
 
-Labeling Steps
 1. Find and Analyze the Dashboard/Graph
 The data row begins with searching the web for a reference image of a business-related dashboard or graph that matches the chart description you are given. For example, you may search for something such as “dashboard for business software”.
 
